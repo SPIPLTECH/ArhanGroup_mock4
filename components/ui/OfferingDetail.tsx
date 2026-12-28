@@ -1,10 +1,11 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
+import ClipStrip from "@/components/ClipStrip";
 import VideoBg from "@/components/VideoBg";
 import InquiryForm from "@/components/InquiryForm";
 import type { Offering } from "@/lib/types";
 import PageHero from "./PageHero";
-import { OfferingCard } from "./Blocks";
+import { OfferingCard, SectionHead } from "./Blocks";
 import { DetailTabs } from "./Interactive";
 
 type Props = { item: Offering; siblings: Offering[]; base: string; section: string };
@@ -29,6 +30,15 @@ export default function OfferingDetail({ item, siblings, base, section }: Props)
           <DetailTabs item={item} />
         </div>
       </section>
+
+      {item.clips && (
+        <section className="sec">
+          <div className="frame">
+            <SectionHead tag="In action" title={`${item.title} at work.`} />
+            <ClipStrip item={item} />
+          </div>
+        </section>
+      )}
 
       <section className="sec sec--steel">
         <div className="frame mosaic">

@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Sustainability" };
 export default function Sustainability() {
   return (
     <>
-      <PageHero eyebrow="Sustainability" title={sustainability.headline} text={sustainability.intro} video="campus-aerial" crumbs={[{ label: "Sustainability", href: "/sustainability" }]} />
+      <PageHero eyebrow="Sustainability" title={sustainability.headline} text={sustainability.intro} video="wind-solar" crumbs={[{ label: "Sustainability", href: "/sustainability" }]} />
 
       <nav className="seg-nav" aria-label="On this page">
         <div className="frame">

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 import InquiryForm from "@/components/InquiryForm";
+import EmailList from "@/components/EmailList";
 import PageHero from "@/components/ui/PageHero";
 import { company } from "@/lib/content";
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = { title: "Contact" };
 export default function Contact() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="How can we help?" text="Technologies, partnerships, careers or media — reach the right Arhan team." image="/media/img/earth.webp" crumbs={[{ label: "Contact", href: "/contact" }]} />
+      <PageHero eyebrow="Contact" title="How can we help?" text="Technologies, partnerships, careers or media — reach the right Arhan team." video="earth" crumbs={[{ label: "Contact", href: "/contact" }]} />
       <section className="sec">
         <div className="frame collab-grid">
           <Reveal className="offices">
@@ -23,11 +24,8 @@ export default function Contact() {
               </div>
             ))}
             <div className="office office--accent">
-              <p className="tag tag--light">Direct</p>
-              <p>
-                <a href={`mailto:${company.email}`}>{company.email}</a>
-              </p>
-              <p>{company.phone}</p>
+              <p className="tag tag--light">Write to us</p>
+              <EmailList />
             </div>
           </Reveal>
           <Reveal delay={100} className="panel">

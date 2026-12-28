@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
+import GlobeStory from "@/components/GlobeStory";
 import VideoBg from "@/components/VideoBg";
 import SplitText from "@/components/SplitText";
 import GlobalNetwork from "@/components/GlobalNetwork";
@@ -8,9 +9,9 @@ import { Counter, HeroTabs, HScroll, NewsCarousel, PillarTabs, ValueAccordion } 
 import { collaborate, company, founderMessage, globalReach, innovations, mission, news, products, sustainability, values, vision } from "@/lib/content";
 
 const pillars = [
-  { label: "Industry", title: "Connecting Technology.", text: "World-class Japanese manufacturing technologies that strengthen productivity, precision and global competitiveness.", href: "/products", video: "auto-line" },
+  { label: "Industry", title: "Connecting Technology.", text: "World-class Japanese manufacturing technologies that strengthen productivity, precision and global competitiveness.", href: "/products", video: "robot-cells" },
   { label: "Innovation", title: "Empowering Industry.", text: "Original technologies in water, functional coatings and photocatalysis — engineered for a better life.", href: "/innovation", video: "water-reactors" },
-  { label: "Sustainability", title: "Enriching Lives.", text: "Technologies that protect the environment and support the well-being of all living beings.", href: "/sustainability", video: "campus-aerial" },
+  { label: "Sustainability", title: "Enriching Lives.", text: "Technologies that protect the environment and support the well-being of all living beings.", href: "/sustainability", video: "green-facility" },
   { label: "Partnerships", title: "Shaping the Future.", text: "Connecting Japan, India and global entrepreneurs to create shared success.", href: "/collaborate", video: "train" },
 ];
 
@@ -49,6 +50,8 @@ export default function Home() {
           All solutions
         </Link>
       </HScroll>
+
+      <GlobeStory />
 
       <section className="sec global">
         <div className="frame global-grid">

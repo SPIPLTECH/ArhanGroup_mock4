@@ -11,7 +11,7 @@ export const metadata: Metadata = { title: "Careers" };
 export default function Careers() {
   return (
     <>
-      <PageHero eyebrow="Careers" title={careersIntro.headline} text={careersIntro.text} video="fuselage" crumbs={[{ label: "Careers", href: "/careers" }]} />
+      <PageHero eyebrow="Careers" title={careersIntro.headline} text={careersIntro.text} video="engineers-floor" crumbs={[{ label: "Careers", href: "/careers" }]} />
       <section className="sec">
         <div className="frame perks">
           {careersIntro.perks.map((p, i) => (
@@ -23,7 +23,7 @@ export default function Careers() {
           ))}
         </div>
       </section>
-      <section id="positions" className="sec sec--steel anchor">
+      <section id="positions" className="sec sec--steel anchor flow">
         <div className="frame">
           <SectionHead tag="Positions" title="Current openings" text="Live roles served from our careers API — filter, search and apply in one place." />
           <CareersBoard />
@@ -32,7 +32,7 @@ export default function Careers() {
       <section id="associate" className="sec anchor">
         <div className="frame collab-grid">
           <Reveal className="collab-info">
-            <img src="/media/img/satellite.webp" alt="" loading="lazy" />
+            <img src="/media/video/hmi-engineer.jpg" alt="" loading="lazy" />
             <div className="collab-copy">
               <p className="tag">Become an Associate</p>
               <h2>{careersIntro.associate.title}</h2>

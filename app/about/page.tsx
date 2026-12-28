@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import EarthStory from "@/components/EarthStory";
 import Reveal from "@/components/Reveal";
 import PageHero from "@/components/ui/PageHero";
 import { CtaBand, SectionHead } from "@/components/ui/Blocks";
@@ -37,12 +38,14 @@ export default function About() {
         </div>
       </section>
 
+      <EarthStory />
+
       <section id="values" className="sec sec--steel anchor">
         <div className="frame">
           <div className="mv">
             {[
               { k: "Our Mission", d: mission, img: "/media/img/cnc-lathe.webp" },
-              { k: "Our Vision", d: vision, img: "/media/img/space-station.webp" },
+              { k: "Our Vision", d: vision, img: "/media/img/earth-globe.webp" },
             ].map((x, i) => (
               <Reveal key={x.k} delay={i * 100} className="mv-card">
                 <img src={x.img} alt="" loading="lazy" />
@@ -56,8 +59,18 @@ export default function About() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="sec">
+        <div className="frame">
           <SectionHead tag="Our Values" title={valuesIntro} />
           <ValueAccordion values={values} />
+        </div>
+      </section>
+
+      <section className="sec sec--steel">
+        <div className="frame">
           <Reveal className="commit">
             <p className="tag">Our Commitment</p>
             <h3>{commitment.title}</h3>
@@ -66,7 +79,7 @@ export default function About() {
         </div>
       </section>
 
-      <section id="founder" className="sec anchor">
+      <section id="founder" className="sec anchor flow">
         <div className="frame founder">
           <Reveal className="founder-card">
             <div className="fs-mono">SR</div>

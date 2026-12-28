@@ -13,9 +13,9 @@ const images: Record<string, string> = {
   "/about#identity": "/media/img/robot-cell.webp",
   "/about#values": "/media/img/green-campus.webp",
   "/about#founder": "/media/img/research-lab.webp",
-  "/about#story": "/media/img/rail-bridge.webp",
-  "/careers#positions": "/media/img/engine-workshop.webp",
-  "/careers#associate": "/media/img/jet-engine.webp",
+  "/about#story": "/media/img/green-factory.webp",
+  "/careers#positions": "/media/video/engineers-floor.jpg",
+  "/careers#associate": "/media/video/hmi-engineer.jpg",
 };
 
 export default function Header() {

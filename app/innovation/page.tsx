@@ -14,7 +14,7 @@ export default function Innovation() {
         eyebrow="Innovation"
         title="Original technologies for a better world."
         text="Technologies that enhance quality of life, protect the environment and support the well-being of all living beings."
-        video="quantum"
+        video="water-reactors"
         crumbs={[{ label: "Innovation", href: "/innovation" }]}
       />
       <section className="sec">

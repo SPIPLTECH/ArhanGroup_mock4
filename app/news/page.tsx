@@ -11,8 +11,8 @@ export default function News() {
   const [lead, ...rest] = [...news].sort((a, b) => b.date.localeCompare(a.date));
   return (
     <>
-      <PageHero eyebrow="Newsroom" title="News & corporate update" image="/media/img/space-station.webp" crumbs={[{ label: "News", href: "/news" }]} />
-      <section className="sec">
+      <PageHero eyebrow="Newsroom" title="News & corporate update" image="/media/img/earth-globe.webp" crumbs={[{ label: "News", href: "/news" }]} />
+      <section className="sec flow">
         <div className="frame">
           <Reveal className="lead-news">
             <Link href={`/news/${lead.slug}`}>

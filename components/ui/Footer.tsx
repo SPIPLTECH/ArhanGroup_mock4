@@ -41,6 +41,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {company.group}. {company.tagline}
           </span>
           <span className="ftr-bar-links">
+            <a href={`mailto:${company.email}`}>{company.email}</a>
             <Link href="/contact">Contact</Link>
             <Link href="/careers">Careers</Link>
             <Link href="/admin">Admin</Link>
